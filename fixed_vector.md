@@ -27,7 +27,7 @@ using const_reverse_iterator = std::reverse_iterator<const_iterator>;
 ## 멤버 함수
    
 #### 생성 및 소멸 함수
-- [(constructor)](fixed_vector::constructor)
+- [(constructor)](/myyrakle/xstl/wiki/fixed_vector::constructor)
 - [(destructor)](fixed_vector::destructor)
 - [operator=](fixed_vector::operator=)
 - [assign](fixed_vector::assign)
