@@ -4,7 +4,7 @@
 template <class T>
 class fixed_vector;  
 ```
-
+   
 #### 멤버 타입
 ```
 using value_type = T;
@@ -19,10 +19,10 @@ class const_iterator;
 using reverse_iterator = std::reverse_iterator<iterator>;
 using const_reverse_iterator = std::reverse_iterator<const_iterator>;
 ```
-
-
+   
+   
 ## 멤버 함수
-
+   
 #### 생성 및 소멸 함수
 - [(constructor)](fixed_vector::constructor)
 - [(destructor)](fixed_vector::destructor)
