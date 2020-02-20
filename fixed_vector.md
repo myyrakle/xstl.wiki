@@ -4,6 +4,8 @@
 template <class T>
 class fixed_vector;  
 ```
+T는 배열 각 요소의 타입입니다.
+   
    
 #### 멤버 타입
 ```
@@ -19,7 +21,8 @@ class const_iterator;
 using reverse_iterator = std::reverse_iterator<iterator>;
 using const_reverse_iterator = std::reverse_iterator<const_iterator>;
 ```
-   
+
+***
    
 ## 멤버 함수
    
